@@ -376,7 +376,7 @@ export const TRANSLATIONS: Record<Locale, TranslationBundle> = {
       productTitleSuffix: "El Botegher Limone sul Garda",
     },
     promoBar:
-      "Spedizione calcolata sul peso · -30% da €100 · Gratis fino a 10 kg (o -70%) da €200 · Codice GARDA5 (-5%)",
+      "Inserisci il codice GARDA5 nel carrello per ottenere subito il -5% sul tuo ordine",
     nav: {
       catalog: "Catalogo",
       reviews: "Recensioni",
@@ -726,7 +726,7 @@ export const TRANSLATIONS: Record<Locale, TranslationBundle> = {
       productTitleSuffix: "El Botegher Lake Garda",
     },
     promoBar:
-      "Weight-based shipping · -30% from €100 · Free up to 10 kg (or -70%) from €200 · Code GARDA5 (-5%)",
+      "Enter code GARDA5 in your bag for an instant 5% off your order",
     nav: {
       catalog: "Shop",
       reviews: "Reviews",
@@ -1076,7 +1076,7 @@ export const TRANSLATIONS: Record<Locale, TranslationBundle> = {
       productTitleSuffix: "El Botegher Gardasee",
     },
     promoBar:
-      "Versand nach Gewicht · -30% ab €100 · Gratis bis 10 kg (oder -70%) ab €200 · Code GARDA5 (-5%)",
+      "Gib den Code GARDA5 im Warenkorb ein und sichere dir sofort 5% Rabatt",
     nav: {
       catalog: "Shop",
       reviews: "Bewertungen",
