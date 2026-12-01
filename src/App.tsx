@@ -2155,13 +2155,44 @@ export default function App() {
         </div>
       )}
 
-      {/* Floating Multilingual Switcher (IT / EN / DE) */}
+      {/* Floating WhatsApp Contact Button (Bottom-Left) */}
+      <a
+        href={`https://wa.me/393891190151?text=${encodeURIComponent(
+          locale === "en"
+            ? "Hello El Botegher! I would like information about your products."
+            : locale === "de"
+              ? "Hallo El Botegher! Ich hätte eine Frage zu Ihren Produkten."
+              : "Ciao El Botegher! Vorrei informazioni sui vostri prodotti."
+        )}`}
+        target="_blank"
+        rel="noreferrer"
+        aria-label="WhatsApp El Botegher"
+        className={`fixed left-3 sm:left-6 z-40 inline-flex items-center gap-2 min-h-[42px] px-3.5 py-2 rounded-xl bg-[#187742] text-white border border-[#125d33] shadow-xl hover:bg-[#136135] transition-all text-xs font-semibold ${
+          cookieBannerVisible
+            ? "bottom-40 sm:bottom-36"
+            : activeProductPage
+              ? "bottom-20 sm:bottom-6"
+              : "bottom-4 sm:bottom-6"
+        }`}
+      >
+        <MessageCircle className="w-4 h-4 shrink-0" />
+        <span className="hidden sm:inline">
+          {locale === "en"
+            ? "WhatsApp · Contact us"
+            : locale === "de"
+              ? "WhatsApp · Kontakt"
+              : "WhatsApp · Contattaci"}
+        </span>
+        <span className="sm:hidden">WhatsApp</span>
+      </a>
+
+      {/* Floating Multilingual Switcher (Bottom-Right) */}
       <div
         role="group"
         aria-label="Language switcher"
         className={`fixed right-3 sm:right-6 z-40 flex items-center gap-1 p-1 rounded-xl bg-white/95 backdrop-blur-md border border-[#d6cfc0] shadow-xl transition-all ${
           cookieBannerVisible
-            ? "bottom-36 sm:bottom-6"
+            ? "bottom-40 sm:bottom-6"
             : activeProductPage
               ? "bottom-20 sm:bottom-6"
               : "bottom-4 sm:bottom-6"
