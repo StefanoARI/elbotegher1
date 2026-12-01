@@ -1,0 +1,6 @@
+{
+  "name": "El Botegher — Limone sul Garda dal 2008",
+  "description": "Bottega online di Limoncello del Garda, specialità artigianali del Laboratorio Fra' Luca, olio extravergine, pasta, conserve e profumeria al limone.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
